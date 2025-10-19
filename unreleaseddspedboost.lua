@@ -23,7 +23,7 @@ end
 game:GetService("UserInputService").InputBegan:Connect(function(input, gameProcessed)
     if gameProcessed then return end
     
-    if input.KeyCode == Enum.KeyCode.Q then
+    if input.KeyCode == Enum.KeyCode.L then
         toggleSpeed()
     end
 end)
@@ -47,4 +47,5 @@ print("Speed boost script loaded!")
 print("Press Q to toggle speed boost")
 print("Current speed settings:")
 print("- Normal: " .. normalSpeed)
+
 print("- Boosted: " .. boostedSpeed)
